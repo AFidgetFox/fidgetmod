@@ -10,16 +10,16 @@ import net.minecraft.util.Identifier;
 import rcs.afidgetfox.fidgetmod.Fidgetmod;
 import rcs.afidgetfox.fidgetmod.block.ModBlocks;
 
-public class ModItemGroups {
+public class FidgetmodItemGroups {
     public static final ItemGroup FIDGETMOD_ITEMS_GROUP = Registry.register(
             Registries.ITEM_GROUP,
             Identifier.of(Fidgetmod.MOD_ID, "fidgetmod_items"),
             FabricItemGroup.builder()
-                    .icon(() -> new ItemStack(ModItems.PINK_GARNET))
+                    .icon(() -> new ItemStack(FidgetmodItems.PINK_GARNET))
                     .displayName(Text.translatable("itemgroup.fidgetmod.fidgetmod_items"))
                     .entries((displayContext, entries) -> {
-                        entries.add(ModItems.PINK_GARNET);
-                        entries.add(ModItems.RAW_PINK_GARNET);
+                        entries.add(FidgetmodItems.PINK_GARNET);
+                        entries.add(FidgetmodItems.RAW_PINK_GARNET);
                     }).build());
 
     public static final ItemGroup FIDGETMOD_BLOCKS_GROUP = Registry.register(

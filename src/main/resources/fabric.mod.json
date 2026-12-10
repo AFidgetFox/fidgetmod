@@ -12,7 +12,7 @@
 		"sources": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
 	},
 	"license": "MIT",
-	"icon": "assets/fidgetmod/icon.png",
+	"icon": "assets/fidgetmod/fidgetmodicon_x128.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
