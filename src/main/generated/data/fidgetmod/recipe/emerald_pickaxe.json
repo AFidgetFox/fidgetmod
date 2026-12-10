@@ -2,20 +2,20 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "#": {
-      "item": "minecraft:stick"
-    },
-    "X": {
+    "E": {
       "item": "minecraft:emerald"
+    },
+    "i": {
+      "item": "fidgetmod:iron_rod"
     }
   },
   "pattern": [
-    "X",
-    "X",
-    "#"
+    "EEE",
+    " i ",
+    " i "
   ],
   "result": {
     "count": 1,
-    "id": "fidgetmod:emerald_sword"
+    "id": "fidgetmod:emerald_pickaxe"
   }
 }

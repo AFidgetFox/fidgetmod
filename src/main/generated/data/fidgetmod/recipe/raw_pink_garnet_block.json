@@ -2,17 +2,17 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "fidgetmod:pink_garnet"
+    "R": {
+      "item": "fidgetmod:raw_pink_garnet"
     }
   },
   "pattern": [
-    "###",
-    "###",
-    "###"
+    "RRR",
+    "RRR",
+    "RRR"
   ],
   "result": {
     "count": 1,
-    "id": "fidgetmod:pink_garnet_block"
+    "id": "fidgetmod:raw_pink_garnet_block"
   }
 }

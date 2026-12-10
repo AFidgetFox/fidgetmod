@@ -3,14 +3,14 @@ package rcs.afidgetfox.fidgetmod.item;
 import com.google.common.base.Supplier;
 import com.google.common.base.Suppliers;
 import net.minecraft.item.Items;
-import rcs.afidgetfox.fidgetmod.util.FidgetmodTags;
+import rcs.afidgetfox.fidgetmod.util.ModTags;
 import net.minecraft.block.Block;
 import net.minecraft.item.ToolMaterial;
 import net.minecraft.recipe.Ingredient;
 import net.minecraft.registry.tag.TagKey;
 
-public enum FidgetmodToolMaterials implements ToolMaterial {
-    EMERALD(FidgetmodTags.Blocks.INCORRECT_FOR_EMERALD_TOOL,
+public enum ModToolMaterials implements ToolMaterial {
+    EMERALD(ModTags.Blocks.INCORRECT_FOR_EMERALD_TOOL,
             1351, 8.5F, 2.5F, 10, () -> Ingredient.ofItems(Items.EMERALD));
 
     private final TagKey<Block> inverseTag;
@@ -20,8 +20,8 @@ public enum FidgetmodToolMaterials implements ToolMaterial {
     private final int enchantability;
     private final Supplier<Ingredient> repairIngredient;
 
-    FidgetmodToolMaterials(final TagKey<Block> inverseTag, final int itemDurability, final float miningSpeed,
-                           final float attackDamage, final int enchantability, final Supplier<Ingredient> repairIngredient) {
+    ModToolMaterials(final TagKey<Block> inverseTag, final int itemDurability, final float miningSpeed,
+                     final float attackDamage, final int enchantability, final Supplier<Ingredient> repairIngredient) {
         this.inverseTag = inverseTag;
         this.itemDurability = itemDurability;
         this.miningSpeed = miningSpeed;

@@ -4,9 +4,8 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.registry.RegistryWrapper;
 import net.minecraft.registry.tag.BlockTags;
-import rcs.afidgetfox.fidgetmod.Fidgetmod;
 import rcs.afidgetfox.fidgetmod.block.ModBlocks;
-import rcs.afidgetfox.fidgetmod.util.FidgetmodTags;
+import rcs.afidgetfox.fidgetmod.util.ModTags;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -16,11 +15,15 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     }
     @Override
     protected void configure(RegistryWrapper.WrapperLookup wrapperLookup) {
-        getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE); /* ADD BLOCKS HERE WHEN I ADD NEW BLOCKS TO THE GAME */
+        getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
+                .add(ModBlocks.PINK_GARNET_BLOCK)
+                .add(ModBlocks.RAW_PINK_GARNET_BLOCK);
 
-        getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL); /* SAME HERE */
+        getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL)
+                .add(ModBlocks.PINK_GARNET_BLOCK)
+                .add(ModBlocks.RAW_PINK_GARNET_BLOCK);
 
-        getOrCreateTagBuilder(FidgetmodTags.Blocks.NEEDS_EMERALD_TOOL)
-                .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
+        getOrCreateTagBuilder(ModTags.Blocks.NEEDS_EMERALD_TOOL)
+                .forceAddTag(BlockTags.NEEDS_DIAMOND_TOOL);
     }
 }
