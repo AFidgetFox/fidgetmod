@@ -6,3 +6,11 @@
 <h1 align="center" id="title">about the mod</h1>
 
 <p id="description">This is a mod I made just to mess around with Minecraft Java modding! It's not serious or anything it's just for fun.</p>
+
+# FEATURES SO FAR
+
+<p id="description">Full set of emerald tools, crafted with emeralds and a new item I added called an iron rod, crafted with 2 iron ingots.</p>
+
+# PLANNED FEATURES
+
+<p id="description">Unique tool sets, more features around the emerald tools, crazy boss fights, overpowered stuff, cool building blocks.</p>
