@@ -13,4 +13,4 @@
 
 # PLANNED FEATURES
 
-<p id="description">Unique tool sets, more features around the emerald tools, crazy boss fights, overpowered stuff, cool building blocks.</p>
+<p id="description">Unique tool and armor sets, more features around the emerald tools, emerald armor, crazy boss fights, overpowered stuff, cool building blocks.</p>
