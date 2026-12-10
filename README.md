@@ -14,3 +14,5 @@
 # PLANNED FEATURES
 
 <p id="description">Unique tool and armor sets, more features around the emerald tools, emerald armor, crazy boss fights, overpowered stuff, cool building blocks.</p>
+
+<p id="description">Disclaimer: Supporting other mods is not a priority anytime soon. As of right now I'm making this as a standalone mod meant to be played on its own.</p>
