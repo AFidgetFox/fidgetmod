@@ -20,6 +20,11 @@ public class FidgetmodItemGroups {
                     .entries((displayContext, entries) -> {
                         entries.add(FidgetmodItems.PINK_GARNET);
                         entries.add(FidgetmodItems.RAW_PINK_GARNET);
+                        entries.add(FidgetmodItems.EMERALD_SWORD);
+                        entries.add(FidgetmodItems.EMERALD_PICKAXE);
+                        entries.add(FidgetmodItems.EMERALD_AXE);
+                        entries.add(FidgetmodItems.EMERALD_SHOVEL);
+                        entries.add(FidgetmodItems.EMERALD_HOE);
                     }).build());
 
     public static final ItemGroup FIDGETMOD_BLOCKS_GROUP = Registry.register(
