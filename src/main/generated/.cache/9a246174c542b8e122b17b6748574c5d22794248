@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-10T21:14:09.972950668	fidgetmod/Model Definitions
+// 1.21.1	2026-12-10T21:24:13.514892815	fidgetmod/Model Definitions
 43b9a5b3e3d3117550cb0b4a7eb5c6417430a06c assets/fidgetmod/blockstates/depleted_emerald_overcharger.json
 e47dc1ba58df85795c4c89584009b75409c45ba7 assets/fidgetmod/models/item/emerald_overcharger.json
 8bbe1fb1b07e3edbe1d93e891e84d2aec8d9d9c7 assets/fidgetmod/models/item/iron_rod.json
@@ -18,5 +18,5 @@ f3420e4c8cc3e7388ddac4e9834c383cbab7ca1d assets/fidgetmod/models/item/emerald_pi
 a30bedbc6c27accca0d30c4143e1446dffe251cb assets/fidgetmod/models/item/overcharged_emerald_axe.json
 327a7514c7d65ac9380647a9cbff3acfe7fd4e8e assets/fidgetmod/models/item/emerald_sword.json
 b28eb57a3a48f991af676728ca7e56c9164c1219 assets/fidgetmod/models/block/sapphire_block.json
-889b98500623f19b568f6d6d702de15c6844f10b assets/fidgetmod/models/item/depleted_emerald_overcharger.json
 fa955c246bac0f246490cb3db95f808636f8a21e assets/fidgetmod/models/item/overcharged_emerald_shovel.json
+889b98500623f19b568f6d6d702de15c6844f10b assets/fidgetmod/models/item/depleted_emerald_overcharger.json
