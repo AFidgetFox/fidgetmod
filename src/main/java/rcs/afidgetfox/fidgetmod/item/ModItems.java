@@ -69,8 +69,8 @@ public class ModItems {
         Fidgetmod.LOGGER.info("Registering Mod Items for " + Fidgetmod.MOD_ID);
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(entries -> {
-            entries.add(IRON_ROD);
-            entries.add(SAPPHIRE);
+            entries.addAfter(Items.STICK, IRON_ROD);
+            entries.addAfter(Items.DIAMOND, SAPPHIRE);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(entries -> {
             entries.addAfter(Items.NETHERITE_SWORD, EMERALD_SWORD, OVERCHARGED_EMERALD_SWORD);
