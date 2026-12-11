@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_raw_pink_garnet": {
+    "has_sapphire": {
       "conditions": {
         "items": [
           {
-            "items": "fidgetmod:raw_pink_garnet"
+            "items": "fidgetmod:sapphire"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "fidgetmod:raw_pink_garnet_block"
+        "recipe": "fidgetmod:sapphire_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_raw_pink_garnet"
+      "has_sapphire"
     ]
   ],
   "rewards": {
     "recipes": [
-      "fidgetmod:raw_pink_garnet_block"
+      "fidgetmod:sapphire_block"
     ]
   }
 }

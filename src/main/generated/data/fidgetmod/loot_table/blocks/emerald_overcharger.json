@@ -11,7 +11,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "fidgetmod:raw_pink_garnet_block"
+          "name": "minecraft:poisonous_potato"
         }
       ],
       "rolls": 1.0

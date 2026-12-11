@@ -1,4 +1,5 @@
-// 1.21.1	2026-12-10T00:33:28.169548624	fidgetmod/Tags for minecraft:block
-1280057226ee8aab1202a00a9ed476c9fb4b947c data/minecraft/tags/block/mineable/pickaxe.json
-1280057226ee8aab1202a00a9ed476c9fb4b947c data/minecraft/tags/block/needs_iron_tool.json
-a249c46329a41538f49a564e1f14338aaf1be5a0 data/fidgetmod/tags/block/needs_emerald_tool.json
+// 1.21.1	2026-12-10T21:14:09.973512407	fidgetmod/Tags for minecraft:block
+0b6544bd5cb7f09754b8a3c6911198bc4329e858 data/minecraft/tags/block/mineable/pickaxe.json
+a249c46329a41538f49a564e1f14338aaf1be5a0 data/fidgetmod/tags/block/needs_overcharged_emerald_tool.json
+0b6544bd5cb7f09754b8a3c6911198bc4329e858 data/minecraft/tags/block/needs_iron_tool.json
+32b13946c4cd1f944b029659ccce5fcb2adad4ff data/fidgetmod/tags/block/needs_emerald_tool.json

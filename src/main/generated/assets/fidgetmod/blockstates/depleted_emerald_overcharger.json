@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "fidgetmod:block/depleted_emerald_overcharger",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "fidgetmod:block/depleted_emerald_overcharger"
+    },
+    "facing=south": {
+      "model": "fidgetmod:block/depleted_emerald_overcharger",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "fidgetmod:block/depleted_emerald_overcharger",
+      "y": 270
+    }
+  }
+}

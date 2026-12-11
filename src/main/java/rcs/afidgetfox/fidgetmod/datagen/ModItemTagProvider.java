@@ -21,5 +21,11 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
         getOrCreateTagBuilder(ItemTags.AXES).add(ModItems.EMERALD_AXE);
         getOrCreateTagBuilder(ItemTags.SHOVELS).add(ModItems.EMERALD_SHOVEL);
         getOrCreateTagBuilder(ItemTags.HOES).add(ModItems.EMERALD_HOE);
+
+        getOrCreateTagBuilder(ItemTags.SWORDS).add(ModItems.OVERCHARGED_EMERALD_SWORD);
+        getOrCreateTagBuilder(ItemTags.PICKAXES).add(ModItems.OVERCHARGED_EMERALD_PICKAXE);
+        getOrCreateTagBuilder(ItemTags.AXES).add(ModItems.OVERCHARGED_EMERALD_AXE);
+        getOrCreateTagBuilder(ItemTags.SHOVELS).add(ModItems.OVERCHARGED_EMERALD_SHOVEL);
+        getOrCreateTagBuilder(ItemTags.HOES).add(ModItems.OVERCHARGED_EMERALD_HOE);
     }
 }

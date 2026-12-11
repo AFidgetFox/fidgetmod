@@ -1,7 +1,5 @@
 {
-  "item.fidgetmod.pink_garnet": "Pink Garnet",
-  "item.fidgetmod.raw_pink_garnet": "Raw Pink Garnet",
-
+  "item.fidgetmod.sapphire": "Sapphire",
   "item.fidgetmod.iron_rod": "Iron Rod",
 
   "item.fidgetmod.emerald_sword": "Emerald Sword",
@@ -10,8 +8,16 @@
   "item.fidgetmod.emerald_shovel": "Emerald Shovel",
   "item.fidgetmod.emerald_hoe": "Emerald Hoe",
 
-  "block.fidgetmod.pink_garnet_block": "Pink Garnet Block",
-  "block.fidgetmod.raw_pink_garnet_block": "Raw Pink Garnet Block",
+  "item.fidgetmod.overcharged_emerald_sword": "Overcharged Emerald Sword",
+  "item.fidgetmod.overcharged_emerald_pickaxe": "Overcharged Emerald Pickaxe",
+  "item.fidgetmod.overcharged_emerald_axe": "Overcharged Emerald Axe",
+  "item.fidgetmod.overcharged_emerald_shovel": "Overcharged Emerald Shovel",
+  "item.fidgetmod.overcharged_emerald_hoe": "Overcharged Emerald Hoe",
+
+  "block.fidgetmod.sapphire_block": "Sapphire Block",
+  "block.fidgetmod.emerald_overcharger": "Emerald Overcharger",
+  "block.fidgetmod.depleted_emerald_overcharger": "Depleted Emerald Overcharger",
+
 
   "itemgroup.fidgetmod.fidgetmod_items": "Fidgetmod Items",
   "itemgroup.fidgetmod.fidgetmod_blocks": "Fidgetmod Blocks"

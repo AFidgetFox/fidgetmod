@@ -3,7 +3,7 @@
   "category": "misc",
   "key": {
     "R": {
-      "item": "fidgetmod:raw_pink_garnet"
+      "item": "fidgetmod:sapphire"
     }
   },
   "pattern": [
@@ -13,6 +13,6 @@
   ],
   "result": {
     "count": 1,
-    "id": "fidgetmod:raw_pink_garnet_block"
+    "id": "fidgetmod:sapphire_block"
   }
 }

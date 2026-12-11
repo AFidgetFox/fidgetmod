@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "fidgetmod:block/emerald_overcharger_front",
+    "side": "fidgetmod:block/emerald_overcharger_side",
+    "top": "fidgetmod:block/emerald_overcharger_top"
+  }
+}

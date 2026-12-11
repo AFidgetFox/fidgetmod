@@ -2,11 +2,11 @@ package rcs.afidgetfox.fidgetmod.datagen;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
-import net.minecraft.data.client.BlockStateModelGenerator;
-import net.minecraft.data.client.ItemModelGenerator;
-import net.minecraft.data.client.Models;
-import rcs.afidgetfox.fidgetmod.item.ModItems;
+import net.minecraft.block.Block;
+import net.minecraft.data.client.*;
+import net.minecraft.util.Identifier;
 import rcs.afidgetfox.fidgetmod.block.ModBlocks;
+import rcs.afidgetfox.fidgetmod.item.ModItems;
 
 public class ModModelProvider extends FabricModelProvider {
     public ModModelProvider(FabricDataOutput output) {
@@ -14,22 +14,41 @@ public class ModModelProvider extends FabricModelProvider {
     }
 
     @Override
-    public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
-        BlockStateModelGenerator.BlockTexturePool pinkGarnetPool = blockStateModelGenerator
-                .registerCubeAllModelTexturePool(ModBlocks.PINK_GARNET_BLOCK);
-        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.RAW_PINK_GARNET_BLOCK);
+    public void generateBlockStateModels(BlockStateModelGenerator gen) {
+        BlockStateModelGenerator.BlockTexturePool fidgetmodPool =
+                gen.registerCubeAllModelTexturePool(ModBlocks.SAPPHIRE_BLOCK);
+
+        Block energizerCoreBlock = ModBlocks.EMERALD_OVERCHARGER;
+        Identifier energizerCoreModel = TexturedModel.ORIENTABLE.upload(energizerCoreBlock, gen.modelCollector);
+        gen.blockStateCollector.accept(
+                VariantsBlockStateSupplier.create(energizerCoreBlock,
+                                BlockStateVariant.create().put(VariantSettings.MODEL, energizerCoreModel))
+                        .coordinate(BlockStateModelGenerator.createNorthDefaultHorizontalRotationStates())
+        );
+        Block depletedEnergizerBlock = ModBlocks.DEPLETED_EMERALD_OVERCHARGER;
+        Identifier depletedEnergizerModel = TexturedModel.ORIENTABLE.upload(depletedEnergizerBlock, gen.modelCollector);
+        gen.blockStateCollector.accept(
+                VariantsBlockStateSupplier.create(depletedEnergizerBlock,
+                                BlockStateVariant.create().put(VariantSettings.MODEL, depletedEnergizerModel))
+                        .coordinate(BlockStateModelGenerator.createNorthDefaultHorizontalRotationStates())
+        );
     }
 
     @Override
     public void generateItemModels(ItemModelGenerator itemModelGenerator) {
-        itemModelGenerator.register(ModItems.PINK_GARNET, Models.GENERATED);
-        itemModelGenerator.register(ModItems.RAW_PINK_GARNET, Models.GENERATED);
+        itemModelGenerator.register(ModItems.SAPPHIRE, Models.GENERATED);
 
         itemModelGenerator.register(ModItems.EMERALD_SWORD, Models.HANDHELD);
         itemModelGenerator.register(ModItems.EMERALD_PICKAXE, Models.HANDHELD);
         itemModelGenerator.register(ModItems.EMERALD_AXE, Models.HANDHELD);
         itemModelGenerator.register(ModItems.EMERALD_SHOVEL, Models.HANDHELD);
         itemModelGenerator.register(ModItems.EMERALD_HOE, Models.HANDHELD);
+
+        itemModelGenerator.register(ModItems.OVERCHARGED_EMERALD_SWORD, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.OVERCHARGED_EMERALD_PICKAXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.OVERCHARGED_EMERALD_AXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.OVERCHARGED_EMERALD_SHOVEL, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.OVERCHARGED_EMERALD_HOE, Models.HANDHELD);
 
         itemModelGenerator.register(ModItems.IRON_ROD, Models.HANDHELD);
     }

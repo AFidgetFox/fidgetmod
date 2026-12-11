@@ -11,21 +11,30 @@ import net.minecraft.registry.Registry;
 import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 import rcs.afidgetfox.fidgetmod.Fidgetmod;
+import rcs.afidgetfox.fidgetmod.block.custom.DepletedEnergizerCore;
+import rcs.afidgetfox.fidgetmod.block.custom.EnergizerCore;
 
 public class ModBlocks {
 
-    public static final Block PINK_GARNET_BLOCK = registerBlock("pink_garnet_block",
+    public static final Block SAPPHIRE_BLOCK = registerBlock("sapphire_block",
             new Block(AbstractBlock.Settings.create()
+                    .strength(4f)
+                    .requiresTool()
+                    .sounds(BlockSoundGroup.STONE)
+            ));
+    public static final Block DEPLETED_EMERALD_OVERCHARGER = registerBlock("depleted_emerald_overcharger",
+            new DepletedEnergizerCore(AbstractBlock.Settings.create()
                     .strength(4f)
                     .requiresTool()
                     .sounds(BlockSoundGroup.AMETHYST_BLOCK)
             ));
-    public static final Block RAW_PINK_GARNET_BLOCK = registerBlock("raw_pink_garnet_block",
-            new Block(AbstractBlock.Settings.create()
+    public static final Block EMERALD_OVERCHARGER = registerBlock("emerald_overcharger",
+            new EnergizerCore(AbstractBlock.Settings.create()
                     .strength(4f)
                     .requiresTool()
                     .sounds(BlockSoundGroup.AMETHYST_BLOCK)
-            ));
+
+                    ));
 
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);
@@ -40,9 +49,15 @@ public class ModBlocks {
         Fidgetmod.LOGGER.info("Registering Mod Blocks for " + Fidgetmod.MOD_ID);
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
-            entries.add(ModBlocks.PINK_GARNET_BLOCK);
-            entries.add(ModBlocks.RAW_PINK_GARNET_BLOCK);
+            entries.add(ModBlocks.SAPPHIRE_BLOCK);
 
         });
+
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.FUNCTIONAL).register(entries -> {
+            entries.add(ModBlocks.EMERALD_OVERCHARGER);
+            /*entries.add(ModBlocks.DEPLETED_ENERGIZER_CORE);*/
+
+        });
+
     }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "fidgetmod:block/pink_garnet_block"
+    "all": "fidgetmod:block/sapphire_block"
   }
 }

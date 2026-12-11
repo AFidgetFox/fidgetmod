@@ -16,14 +16,19 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     @Override
     protected void configure(RegistryWrapper.WrapperLookup wrapperLookup) {
         getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
-                .add(ModBlocks.PINK_GARNET_BLOCK)
-                .add(ModBlocks.RAW_PINK_GARNET_BLOCK);
+                .add(ModBlocks.SAPPHIRE_BLOCK)
+                .add(ModBlocks.EMERALD_OVERCHARGER)
+                .add(ModBlocks.DEPLETED_EMERALD_OVERCHARGER);
 
         getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL)
-                .add(ModBlocks.PINK_GARNET_BLOCK)
-                .add(ModBlocks.RAW_PINK_GARNET_BLOCK);
+                .add(ModBlocks.SAPPHIRE_BLOCK)
+                .add(ModBlocks.EMERALD_OVERCHARGER)
+                .add(ModBlocks.DEPLETED_EMERALD_OVERCHARGER);
 
         getOrCreateTagBuilder(ModTags.Blocks.NEEDS_EMERALD_TOOL)
+                .forceAddTag(BlockTags.NEEDS_IRON_TOOL);
+
+        getOrCreateTagBuilder(ModTags.Blocks.NEEDS_OVERCHARGED_EMERALD_TOOL)
                 .forceAddTag(BlockTags.NEEDS_DIAMOND_TOOL);
     }
 }

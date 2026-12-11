@@ -11,7 +11,10 @@ import net.minecraft.registry.tag.TagKey;
 
 public enum ModToolMaterials implements ToolMaterial {
     EMERALD(ModTags.Blocks.INCORRECT_FOR_EMERALD_TOOL,
-            1351, 8.5F, 2.5F, 10, () -> Ingredient.ofItems(Items.EMERALD));
+            1351, 8.5F, 2.5F, 10, () -> Ingredient.ofItems(Items.EMERALD)),
+
+    OVERCHARGED_EMERALD(ModTags.Blocks.INCORRECT_FOR_OVERCHARGED_EMERALD_TOOL,
+            1351, 8.5F, 2.5F, 10, () -> Ingredient.EMPTY);
 
     private final TagKey<Block> inverseTag;
     private final int itemDurability;
@@ -29,6 +32,10 @@ public enum ModToolMaterials implements ToolMaterial {
         this.enchantability = enchantability;
         this.repairIngredient = Suppliers.memoize(repairIngredient::get);
     }
+
+
+
+
 
     @Override
     public int getDurability() {

@@ -11,8 +11,10 @@ public class ModTags {
     public static class Blocks {
         public static final TagKey<Block> NEEDS_EMERALD_TOOL = createTag("needs_emerald_tool");
         public static final TagKey<Block> INCORRECT_FOR_EMERALD_TOOL = createTag("incorrect_for_emerald_tool");
-        public static final TagKey<Block> NEEDS_AMETHYST_TOOL = createTag("needs_amethyst_tool");
-        public static final TagKey<Block> INCORRECT_FOR_AMETHYST_TOOL = createTag("incorrect_for_amethyst_tool");
+        public static final TagKey<Block> NEEDS_OVERCHARGED_EMERALD_TOOL = createTag("needs_overcharged_emerald_tool");
+        public static final TagKey<Block> INCORRECT_FOR_OVERCHARGED_EMERALD_TOOL = createTag("incorrect_for_overcharged_emerald_tool");
+        public static final TagKey<Block> NEEDS_SAPPHIRE_TOOL = createTag("needs_sapphire_tool");
+        public static final TagKey<Block> INCORRECT_FOR_SAPPHIRE_TOOL = createTag("incorrect_for_sapphire_tool");
 
         private static TagKey<Block> createTag(String name) {
             return TagKey.of(RegistryKeys.BLOCK, Identifier.of(Fidgetmod.MOD_ID, name));

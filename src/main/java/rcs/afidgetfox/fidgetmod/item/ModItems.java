@@ -8,9 +8,7 @@ import net.minecraft.util.Identifier;
 import rcs.afidgetfox.fidgetmod.Fidgetmod;
 
 public class ModItems {
-    public static final Item PINK_GARNET = registerItem("pink_garnet", new Item(new Item.Settings()));
-    public static final Item RAW_PINK_GARNET = registerItem("raw_pink_garnet", new Item(new Item.Settings()));
-
+    public static final Item SAPPHIRE = registerItem("sapphire", new Item(new Item.Settings()));
     public static final Item IRON_ROD = registerItem("iron_rod", new Item(new Item.Settings()));
 
     public static final SwordItem EMERALD_SWORD = registerItem("emerald_sword",
@@ -38,6 +36,32 @@ public class ModItems {
                     .attributeModifiers(HoeItem.createAttributeModifiers(ModToolMaterials
                             .EMERALD, -3.0F, 0.0F))));
 
+
+    public static final SwordItem OVERCHARGED_EMERALD_SWORD = registerItem("overcharged_emerald_sword",
+            new SwordItem(ModToolMaterials.EMERALD, new Item.Settings()
+                    .attributeModifiers(SwordItem.createAttributeModifiers(ModToolMaterials
+                            .EMERALD, 3, -2.4F))));
+
+    public static final PickaxeItem OVERCHARGED_EMERALD_PICKAXE = registerItem("overcharged_emerald_pickaxe",
+            new PickaxeItem(ModToolMaterials.EMERALD, new Item.Settings()
+                    .attributeModifiers(PickaxeItem.createAttributeModifiers(ModToolMaterials
+                            .EMERALD, 1.0F, -2.8F))));
+
+    public static final AxeItem OVERCHARGED_EMERALD_AXE = registerItem("overcharged_emerald_axe",
+            new AxeItem(ModToolMaterials.EMERALD, new Item.Settings()
+                    .attributeModifiers(AxeItem.createAttributeModifiers(ModToolMaterials
+                            .EMERALD, 5.0F, -3.0F))));
+
+    public static final ShovelItem OVERCHARGED_EMERALD_SHOVEL = registerItem("overcharged_emerald_shovel",
+            new ShovelItem(ModToolMaterials.EMERALD, new Item.Settings()
+                    .attributeModifiers(ShovelItem.createAttributeModifiers(ModToolMaterials
+                            .EMERALD, 1.5F, -3.0F))));
+
+    public static final HoeItem OVERCHARGED_EMERALD_HOE = registerItem("overcharged_emerald_hoe",
+            new HoeItem(ModToolMaterials.EMERALD, new Item.Settings()
+                    .attributeModifiers(HoeItem.createAttributeModifiers(ModToolMaterials
+                            .EMERALD, -3.0F, 0.0F))));
+
     private static <T extends Item> T registerItem(String name, T item) {
         return Registry.register(Registries.ITEM, Identifier.of(Fidgetmod.MOD_ID, name), item);
     }
@@ -45,18 +69,30 @@ public class ModItems {
         Fidgetmod.LOGGER.info("Registering Mod Items for " + Fidgetmod.MOD_ID);
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(entries -> {
-            entries.add(PINK_GARNET);
-            entries.add(RAW_PINK_GARNET);
+            entries.add(IRON_ROD);
+            entries.add(SAPPHIRE);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(entries -> {
-            entries.add(EMERALD_SWORD);
+            entries.addAfter(Items.NETHERITE_SWORD, EMERALD_SWORD, OVERCHARGED_EMERALD_SWORD);
+            entries.addAfter(Items.NETHERITE_AXE, EMERALD_AXE, OVERCHARGED_EMERALD_AXE);
 
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(entries -> {
-            entries.add(EMERALD_PICKAXE);
-            entries.add(EMERALD_AXE);
-            entries.add(EMERALD_SHOVEL);
-            entries.add(EMERALD_HOE);
+            entries.addAfter(Items.NETHERITE_HOE,
+
+                    EMERALD_PICKAXE,
+                    EMERALD_AXE,
+                    EMERALD_SHOVEL,
+                    EMERALD_HOE,
+
+                    OVERCHARGED_EMERALD_PICKAXE,
+                    OVERCHARGED_EMERALD_AXE,
+                    OVERCHARGED_EMERALD_SHOVEL,
+                    OVERCHARGED_EMERALD_HOE
+
+            );
+
         });
     }
+
 }
