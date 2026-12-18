@@ -1,12 +1,12 @@
 package rcs.afidgetfox.fidgetmod.item;
 
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
-import net.minecraft.component.type.FoodComponents;
 import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import rcs.afidgetfox.fidgetmod.Fidgetmod;
+import rcs.afidgetfox.fidgetmod.item.custom.ValleyMist;
 
 public class ModItems {
     public static final Item SAPPHIRE = registerItem("sapphire", new Item(new Item.Settings()));
@@ -14,7 +14,7 @@ public class ModItems {
     public static final Item IRON_ROD = registerItem("iron_rod", new Item(new Item.Settings()));
 
     public static final Item VALLEY_MIST = registerItem("valley_mist",
-            new Item(new Item.Settings().food(ModFoodComponents.VALLEY_MIST)));
+            new ValleyMist(new Item.Settings().food(ModFoodComponents.VALLEY_MIST)));
 
     public static final SwordItem EMERALD_SWORD = registerItem("emerald_sword",
             new SwordItem(ModToolMaterials.EMERALD, new Item.Settings()
