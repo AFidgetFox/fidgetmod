@@ -20,11 +20,16 @@ public class ModItemGroups {
                     .entries((displayContext, entries) -> {
                         entries.add(ModItems.IRON_ROD);
                         entries.add(ModItems.SAPPHIRE);
+                        entries.add(ModItems.RAINBOW_CRYSTAL);
+
+                        entries.add(ModItems.VALLEY_MIST);
+
                         entries.add(ModItems.EMERALD_SWORD);
                         entries.add(ModItems.EMERALD_PICKAXE);
                         entries.add(ModItems.EMERALD_AXE);
                         entries.add(ModItems.EMERALD_SHOVEL);
                         entries.add(ModItems.EMERALD_HOE);
+
                         entries.add(ModItems.OVERCHARGED_EMERALD_SWORD);
                         entries.add(ModItems.OVERCHARGED_EMERALD_PICKAXE);
                         entries.add(ModItems.OVERCHARGED_EMERALD_AXE);

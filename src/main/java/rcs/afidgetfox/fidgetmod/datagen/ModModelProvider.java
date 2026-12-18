@@ -37,6 +37,10 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateItemModels(ItemModelGenerator itemModelGenerator) {
         itemModelGenerator.register(ModItems.SAPPHIRE, Models.GENERATED);
+        itemModelGenerator.register(ModItems.RAINBOW_CRYSTAL, Models.GENERATED);
+        itemModelGenerator.register(ModItems.IRON_ROD, Models.HANDHELD);
+
+        itemModelGenerator.register(ModItems.VALLEY_MIST, Models.GENERATED);
 
         itemModelGenerator.register(ModItems.EMERALD_SWORD, Models.HANDHELD);
         itemModelGenerator.register(ModItems.EMERALD_PICKAXE, Models.HANDHELD);
@@ -50,6 +54,6 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.OVERCHARGED_EMERALD_SHOVEL, Models.HANDHELD);
         itemModelGenerator.register(ModItems.OVERCHARGED_EMERALD_HOE, Models.HANDHELD);
 
-        itemModelGenerator.register(ModItems.IRON_ROD, Models.HANDHELD);
+
     }
 }
