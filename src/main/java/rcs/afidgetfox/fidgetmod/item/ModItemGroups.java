@@ -21,6 +21,8 @@ public class ModItemGroups {
                         entries.add(ModItems.IRON_ROD);
                         entries.add(ModItems.SAPPHIRE);
                         entries.add(ModItems.RAINBOW_CRYSTAL);
+                        entries.add(ModItems.STARLIGHT_CRYSTAL);
+                        entries.add(ModItems.STARLIGHT_DUST);
 
                         entries.add(ModItems.VALLEY_MIST);
 

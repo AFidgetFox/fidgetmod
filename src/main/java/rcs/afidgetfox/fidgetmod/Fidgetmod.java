@@ -1,8 +1,8 @@
 package rcs.afidgetfox.fidgetmod;
 
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.registry.FuelRegistry;
 import net.minecraft.util.Identifier;
-
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import rcs.afidgetfox.fidgetmod.block.ModBlocks;
@@ -18,6 +18,8 @@ public class Fidgetmod implements ModInitializer {
 		ModItemGroups.registerItemGroups();
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
+
+		FuelRegistry.INSTANCE.add(ModItems.STARLIGHT_CRYSTAL,300000);
 	}
 
 	public static Identifier id(String path) {

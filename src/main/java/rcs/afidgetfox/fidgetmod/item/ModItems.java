@@ -11,7 +11,10 @@ import rcs.afidgetfox.fidgetmod.item.custom.ValleyMist;
 public class ModItems {
     public static final Item SAPPHIRE = registerItem("sapphire", new Item(new Item.Settings()));
     public static final Item RAINBOW_CRYSTAL = registerItem("rainbow_crystal", new Item(new Item.Settings()));
+    public static final Item STARLIGHT_CRYSTAL = registerItem("starlight_crystal", new Item(new Item.Settings()));
+    public static final Item STARLIGHT_DUST = registerItem("starlight_dust", new Item(new Item.Settings()));
     public static final Item IRON_ROD = registerItem("iron_rod", new Item(new Item.Settings()));
+
 
     public static final Item VALLEY_MIST = registerItem("valley_mist",
             new ValleyMist(new Item.Settings().food(ModFoodComponents.VALLEY_MIST)));
