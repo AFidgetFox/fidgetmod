@@ -18,19 +18,46 @@ public class ModBlocks {
 
     public static final Block SAPPHIRE_BLOCK = registerBlock("sapphire_block",
             new Block(AbstractBlock.Settings.create()
-                    .strength(4f)
+                    .strength(4f,6.0f)
                     .requiresTool()
                     .sounds(BlockSoundGroup.STONE)
             ));
+
+
+
+    public static final Block DRIED_MOON_CHEESE_BLOCK = registerBlock("dried_moon_cheese_block",
+            new Block(AbstractBlock.Settings.create()
+                    .strength(1.5f,6.0f)
+                    .requiresTool()
+                    .sounds(BlockSoundGroup.STONE)
+            ));
+    public static final Block MOON_CHEESE_BLOCK = registerBlock("moon_cheese_block",
+            new Block(AbstractBlock.Settings.create()
+                    .strength(0.5f)
+                    .requiresTool()
+                    .sounds(BlockSoundGroup.STONE)
+            ));
+
+
+
+    public static final Block MOON_ROCK = registerBlock("moon_rock",
+            new Block(AbstractBlock.Settings.create()
+                    .strength(3f,6f)
+                    .requiresTool()
+                    .sounds(BlockSoundGroup.STONE)
+            ));
+
+
+
     public static final Block DEPLETED_EMERALD_OVERCHARGER = registerBlock("depleted_emerald_overcharger",
             new DepletedEnergizerCore(AbstractBlock.Settings.create()
-                    .strength(4f)
+                    .strength(4f,1200f)
                     .requiresTool()
                     .sounds(BlockSoundGroup.AMETHYST_BLOCK)
             ));
     public static final Block EMERALD_OVERCHARGER = registerBlock("emerald_overcharger",
             new EnergizerCore(AbstractBlock.Settings.create()
-                    .strength(4f)
+                    .strength(4f,1200f)
                     .requiresTool()
                     .sounds(BlockSoundGroup.AMETHYST_BLOCK)
 
@@ -50,6 +77,9 @@ public class ModBlocks {
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
             entries.add(ModBlocks.SAPPHIRE_BLOCK);
+            entries.add(ModBlocks.MOON_CHEESE_BLOCK);
+            entries.add(ModBlocks.DRIED_MOON_CHEESE_BLOCK);
+            entries.add(ModBlocks.MOON_ROCK);
 
         });
 

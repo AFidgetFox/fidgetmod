@@ -4,6 +4,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.data.server.recipe.RecipeExporter;
 import net.minecraft.data.server.recipe.ShapedRecipeJsonBuilder;
+import net.minecraft.data.server.recipe.ShapelessRecipeJsonBuilder;
 import net.minecraft.item.ItemConvertible;
 import net.minecraft.item.Items;
 import net.minecraft.recipe.book.RecipeCategory;
@@ -11,6 +12,7 @@ import net.minecraft.registry.RegistryWrapper;
 import rcs.afidgetfox.fidgetmod.block.ModBlocks;
 import rcs.afidgetfox.fidgetmod.item.ModItems;
 
+import java.awt.*;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
@@ -26,7 +28,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .pattern("i")
                 .pattern("i")
                 .input('i', Items.IRON_INGOT).criterion(hasItem(Items.IRON_INGOT), conditionsFromItem(Items.IRON_INGOT))
-                .offerTo(exporter);
+                .offerTo(exporter,"iron_rod");
 
 
 
@@ -36,7 +38,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .pattern("i")
                 .input('E', Items.EMERALD).criterion(hasItem(Items.EMERALD), conditionsFromItem(Items.EMERALD))
                 .input('i', ModItems.IRON_ROD).criterion(hasItem(ModItems.IRON_ROD), conditionsFromItem(ModItems.IRON_ROD))
-                .offerTo(exporter);
+                .offerTo(exporter,"emerald_sword");
 
         ShapedRecipeJsonBuilder.create(RecipeCategory.TOOLS, ModItems.EMERALD_PICKAXE)
                 .pattern("EEE")
@@ -44,7 +46,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .pattern(" i ")
                 .input('E', Items.EMERALD).criterion(hasItem(Items.EMERALD), conditionsFromItem(Items.EMERALD))
                 .input('i', ModItems.IRON_ROD).criterion(hasItem(ModItems.IRON_ROD), conditionsFromItem(ModItems.IRON_ROD))
-                .offerTo(exporter);
+                .offerTo(exporter,"emerald_pickaxe");
 
         ShapedRecipeJsonBuilder.create(RecipeCategory.TOOLS, ModItems.EMERALD_AXE)
                 .pattern("EE")
@@ -52,7 +54,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .pattern(" i")
                 .input('E', Items.EMERALD).criterion(hasItem(Items.EMERALD), conditionsFromItem(Items.EMERALD))
                 .input('i', ModItems.IRON_ROD).criterion(hasItem(ModItems.IRON_ROD), conditionsFromItem(ModItems.IRON_ROD))
-                .offerTo(exporter);
+                .offerTo(exporter,"emerald_axe");
 
         ShapedRecipeJsonBuilder.create(RecipeCategory.TOOLS, ModItems.EMERALD_SHOVEL)
                 .pattern("E")
@@ -60,7 +62,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .pattern("i")
                 .input('E', Items.EMERALD).criterion(hasItem(Items.EMERALD), conditionsFromItem(Items.EMERALD))
                 .input('i', ModItems.IRON_ROD).criterion(hasItem(ModItems.IRON_ROD), conditionsFromItem(ModItems.IRON_ROD))
-                .offerTo(exporter);
+                .offerTo(exporter,"emerald_shovel");
 
         ShapedRecipeJsonBuilder.create(RecipeCategory.TOOLS, ModItems.EMERALD_HOE)
                 .pattern("EE ")
@@ -68,7 +70,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .pattern(" i ")
                 .input('E', Items.EMERALD).criterion(hasItem(Items.EMERALD), conditionsFromItem(Items.EMERALD))
                 .input('i', ModItems.IRON_ROD).criterion(hasItem(ModItems.IRON_ROD), conditionsFromItem(ModItems.IRON_ROD))
-                .offerTo(exporter);
+                .offerTo(exporter,"emerald_hoe");
 
 
 
@@ -78,7 +80,22 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .pattern("RRR")
                 .input('R', ModItems.SAPPHIRE)
                 .criterion(hasItem(ModItems.SAPPHIRE), conditionsFromItem(ModItems.SAPPHIRE))
-                .offerTo(exporter);
+                .offerTo(exporter,"sapphire_block_from_sapphires");
+
+
+
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.STARLIGHT_CRYSTAL)
+                .pattern("SSS")
+                .pattern("SSS")
+                .pattern("SSS")
+                .input('S', ModItems.STARLIGHT_DUST)
+                .criterion(hasItem(ModItems.STARLIGHT_DUST), conditionsFromItem(ModItems.STARLIGHT_DUST))
+                .offerTo(exporter, "starlight_crystal_from_dust");
+
+        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.STARLIGHT_DUST, 9)
+                .input(ModItems.STARLIGHT_CRYSTAL)
+                .criterion(hasItem(ModItems.STARLIGHT_CRYSTAL), conditionsFromItem(ModItems.STARLIGHT_CRYSTAL))
+                .offerTo(exporter,"starlight_dust_from_crystal");
 
         /*List<ItemConvertible> PINK_GARNET_SMELTABLES = List.of(ModItems.RAW_PINK_GARNET);
 

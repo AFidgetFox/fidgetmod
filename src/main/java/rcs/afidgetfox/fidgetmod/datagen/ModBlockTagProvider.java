@@ -18,7 +18,12 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
                 .add(ModBlocks.SAPPHIRE_BLOCK)
                 .add(ModBlocks.EMERALD_OVERCHARGER)
-                .add(ModBlocks.DEPLETED_EMERALD_OVERCHARGER);
+                .add(ModBlocks.DEPLETED_EMERALD_OVERCHARGER)
+                .add(ModBlocks.DRIED_MOON_CHEESE_BLOCK);
+
+        getOrCreateTagBuilder(BlockTags.NEEDS_STONE_TOOL)
+                .add(ModBlocks.DRIED_MOON_CHEESE_BLOCK)
+                .add(ModBlocks.MOON_ROCK);
 
         getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.SAPPHIRE_BLOCK)

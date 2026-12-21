@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "fidgetmod:sapphire_block"
+        "recipe": "fidgetmod:sapphire_block_from_sapphires"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "fidgetmod:sapphire_block"
+      "fidgetmod:sapphire_block_from_sapphires"
     ]
   }
 }

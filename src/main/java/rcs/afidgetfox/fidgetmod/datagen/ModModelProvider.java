@@ -17,6 +17,10 @@ public class ModModelProvider extends FabricModelProvider {
     public void generateBlockStateModels(BlockStateModelGenerator gen) {
         BlockStateModelGenerator.BlockTexturePool fidgetmodPool =
                 gen.registerCubeAllModelTexturePool(ModBlocks.SAPPHIRE_BLOCK);
+                gen.registerCubeAllModelTexturePool(ModBlocks.MOON_CHEESE_BLOCK);
+                gen.registerCubeAllModelTexturePool(ModBlocks.DRIED_MOON_CHEESE_BLOCK);
+                gen.registerCubeAllModelTexturePool(ModBlocks.MOON_ROCK);
+
 
         Block energizerCoreBlock = ModBlocks.EMERALD_OVERCHARGER;
         Identifier energizerCoreModel = TexturedModel.ORIENTABLE.upload(energizerCoreBlock, gen.modelCollector);
@@ -38,9 +42,12 @@ public class ModModelProvider extends FabricModelProvider {
     public void generateItemModels(ItemModelGenerator itemModelGenerator) {
         itemModelGenerator.register(ModItems.SAPPHIRE, Models.GENERATED);
         itemModelGenerator.register(ModItems.RAINBOW_CRYSTAL, Models.GENERATED);
+        itemModelGenerator.register(ModItems.STARLIGHT_CRYSTAL, Models.GENERATED);
+        itemModelGenerator.register(ModItems.STARLIGHT_DUST, Models.GENERATED);
         itemModelGenerator.register(ModItems.IRON_ROD, Models.HANDHELD);
 
         itemModelGenerator.register(ModItems.VALLEY_MIST, Models.GENERATED);
+        itemModelGenerator.register(ModItems.MOON_CHEESE, Models.GENERATED);
 
         itemModelGenerator.register(ModItems.EMERALD_SWORD, Models.HANDHELD);
         itemModelGenerator.register(ModItems.EMERALD_PICKAXE, Models.HANDHELD);

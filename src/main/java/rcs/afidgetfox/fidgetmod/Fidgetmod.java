@@ -19,7 +19,8 @@ public class Fidgetmod implements ModInitializer {
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
 
-		FuelRegistry.INSTANCE.add(ModItems.STARLIGHT_CRYSTAL,300000);
+		FuelRegistry.INSTANCE.add(ModItems.STARLIGHT_CRYSTAL,30000);
+		FuelRegistry.INSTANCE.add(ModItems.STARLIGHT_DUST,33333);
 	}
 
 	public static Identifier id(String path) {

@@ -1,11 +1,15 @@
 {
+  "item.fidgetmod.iron_rod": "Iron Rod",
   "item.fidgetmod.sapphire": "Sapphire",
   "item.fidgetmod.rainbow_crystal": "Rainbow Crystal",
-  "item.fidgetmod.iron_rod": "Iron Rod",
+
+  "item.fidgetmod.starlight_crystal": "Starlight Crystal",
+  "item.fidgetmod.starlight_dust": "Starlight Dust",
 
   "item.fidgetmod.valley_mist": "Valley Mist",
-
-  "item.fidgetmod.solar_crystal": "",
+  "tooltip.fidgetmod.valley_mist": "Makes you go FAST.",
+  "item.fidgetmod.moon_cheese": "Moon Cheese",
+  "tooltip.fidgetmod.moon_cheese": "Neither Wensleydale nor Stilton.",
 
   "item.fidgetmod.emerald_sword": "Emerald Sword",
   "item.fidgetmod.emerald_pickaxe": "Emerald Pickaxe",
@@ -22,6 +26,8 @@
   "block.fidgetmod.sapphire_block": "Sapphire Block",
   "block.fidgetmod.emerald_overcharger": "Emerald Overcharger",
   "block.fidgetmod.depleted_emerald_overcharger": "Depleted Emerald Overcharger",
+  "block.fidgetmod.moon_cheese_block": "Moon Cheese Block",
+  "block.fidgetmod.dried_moon_cheese_block": "Dried Moon Cheese Block",
 
 
   "itemgroup.fidgetmod.fidgetmod_items": "Fidgetmod Items",

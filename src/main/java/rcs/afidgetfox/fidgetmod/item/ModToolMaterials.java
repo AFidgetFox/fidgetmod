@@ -30,12 +30,8 @@ public enum ModToolMaterials implements ToolMaterial {
         this.miningSpeed = miningSpeed;
         this.attackDamage = attackDamage;
         this.enchantability = enchantability;
-        this.repairIngredient = Suppliers.memoize(repairIngredient::get);
+        this.repairIngredient = Suppliers.memoize(repairIngredient);
     }
-
-
-
-
 
     @Override
     public int getDurability() {

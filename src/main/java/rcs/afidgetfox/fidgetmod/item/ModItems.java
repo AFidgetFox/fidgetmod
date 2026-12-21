@@ -6,6 +6,7 @@ import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import rcs.afidgetfox.fidgetmod.Fidgetmod;
+import rcs.afidgetfox.fidgetmod.item.custom.MoonCheese;
 import rcs.afidgetfox.fidgetmod.item.custom.ValleyMist;
 
 public class ModItems {
@@ -18,6 +19,9 @@ public class ModItems {
 
     public static final Item VALLEY_MIST = registerItem("valley_mist",
             new ValleyMist(new Item.Settings().food(ModFoodComponents.VALLEY_MIST)));
+
+    public static final Item MOON_CHEESE = registerItem("moon_cheese",
+            new MoonCheese(new Item.Settings().food(ModFoodComponents.MOON_CHEESE)));
 
     public static final SwordItem EMERALD_SWORD = registerItem("emerald_sword",
             new SwordItem(ModToolMaterials.EMERALD, new Item.Settings()
@@ -77,7 +81,7 @@ public class ModItems {
         Fidgetmod.LOGGER.info("Registering Mod Items for " + Fidgetmod.MOD_ID);
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.FOOD_AND_DRINK).register(entries -> {
-           entries.addAfter(Items.HONEY_BOTTLE, VALLEY_MIST);
+           entries.addAfter(Items.HONEY_BOTTLE, VALLEY_MIST, MOON_CHEESE);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(entries -> {
             entries.addAfter(Items.STICK, IRON_ROD);

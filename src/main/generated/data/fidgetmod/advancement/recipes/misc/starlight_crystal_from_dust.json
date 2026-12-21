@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_starlight_dust": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fidgetmod:starlight_dust"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "fidgetmod:starlight_crystal_from_dust"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_starlight_dust"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "fidgetmod:starlight_crystal_from_dust"
+    ]
+  }
+}
